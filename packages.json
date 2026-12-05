@@ -8435,105 +8435,122 @@
   },
   {
     "name": "splitlayout",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/georgtree/splitlayout",
         "method": "git",
         "web": "https://georgtree.github.io/splitlayout/",
         "author": "George Yashin",
         "license": "MIT",
         "artifacts": "https://github.com/georgtree/splitlayout/releases"
-      }],
+      }
+    ],
     "tags": ["tk", "layout"],
     "description": "Dynamic pane layouts for Tcl/Tk."
   },
   {
     "name": "tcl-request",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/mobilemindtech/tcl-request",
         "method": "git",
         "author": "Ricardo Bocchi",
         "license": "Apache-2.0"
-      }],
+      }
+    ],
     "tags": ["http", "requests"],
     "description": "Tcl Requests."
   },
   {
     "name": "tcl-sjson",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/mobilemindtech/tcl-sjson",
         "method": "git",
         "author": "Ricardo Bocchi",
         "license": "Apache-2.0"
-      }],
+      }
+    ],
     "tags": ["json"],
     "description": "Tcl JSON."
   },
   {
     "name": "tjit",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/mobilemindtech/tjit",
         "method": "git",
         "extension": true,
         "author": "Ricardo Bocchi",
         "license": "Apache-2.0"
-      }],
+      }
+    ],
     "tags": ["jit", "compiler", "c-binding"],
     "description": "Tcl JIT package."
   },
   {
     "name": "thashlib",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/jerily/thashlib",
         "method": "git",
         "extension": true,
         "author": "Neofytos Dimitriou",
         "license": "MIT",
         "artifacts": "https://github.com/jerily/thashlib/releases"
-      }],
+      }
+    ],
     "tags": ["openssl", "hash", "hmac"],
     "description": "OpenSSL-backed hashes, HMAC, secure random bytes and hex encoding for Tcl."
   },
   {
     "name": "tarchive",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/jerily/tarchive",
         "method": "git",
         "extension": true,
         "author": "Neofytos Dimitriou",
         "license": "MIT",
         "artifacts": "https://github.com/jerily/tarchive/releases"
-      }],
+      }
+    ],
     "tags": ["libarchive", "archive", "zip", "tar"],
     "description": "Read and extract archives in Tcl with libarchive."
   },
   {
     "name": "tcaptcha",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/jerily/tcaptcha",
         "method": "git",
         "extension": true,
         "author": "jerily",
         "license": "MIT",
         "artifacts": "https://github.com/jerily/tcaptcha/releases"
-      }],
+      }
+    ],
     "tags": ["tclgd", "tink", "captcha"],
     "description": "Configurable PNG CAPTCHA challenges for Tcl 8.6 and Tcl 9, using tclgd and Tink."
   },
   {
     "name": "tkcapture",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/bandoti/tkcapture",
         "method": "git",
         "extension": true,
         "author": "Bandoti Ltd.",
         "license": "Unlicense"
-      }],
+      }
+    ],
     "tags": ["tk", "capture"],
     "description": "A Tk extension that captures any Tk window, widget or region of the calling application into a photo image."
   },
   {
     "name": "tcl.gd",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/flightaware/tcl.gd",
         "method": "git",
         "extension": true,
@@ -8541,56 +8558,65 @@
         "author": "flightaware",
         "license": "BSD-3-Clause",
         "artifacts": "https://github.com/flightaware/tcl.gd/releases"
-      }],
+      }
+    ],
     "tags": ["graphics", "gd"],
     "description": "Feature-complete Tcl interface to GD graphics drawing library."
   },
   {
     "name": "tmfa",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/jerily/tmfa",
         "method": "git",
         "extension": true,
         "author": "jerily",
         "license": "MIT",
         "artifacts": "https://github.com/jerily/tmfa/releases"
-      }],
+      }
+    ],
     "tags": ["authentication", "totp", "hotp", "mfa"],
     "description": "TCL/C extension for Multi-Factor Authentication (MFA) using TOTP and HOTP."
   },
   {
     "name": "tclmesh",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/larsbx/tclmesh",
         "method": "git",
         "web": "https://github.com/larsbx/tclmesh/blob/main/docs/quickstart.md",
         "author": "larsbx",
         "license": "Apache-2.0"
-      }],
+      }
+    ],
     "tags": ["security", "authorization", "dsl", "workflow"],
     "description": "Reference kernel for hash-bound application manifests, capability-scoped languages and idempotent effects."
   },
   {
     "name": "ksuid-tcl",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/jerily/ksuid-tcl",
         "method": "git",
         "extension": true,
         "author": "Neofytos Dimitriou",
         "license": "MIT",
         "artifacts": "https://github.com/jerily/ksuid-tcl/releases"
-      }],
+      }
+    ],
     "tags": ["ksuid", "identifier"],
     "description": "TCL module for K-Sortable Unique Identifiers (KSUIDs)."
   },
   {
     "name": "sshcomm",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/hkoba/sshcomm",
         "method": "git",
         "author": "hkoba",
         "license": "Unlicense"
-      }],
+      }
+    ],
     "tags": [
       "ssh",
       "remote-execution"
@@ -8599,97 +8625,213 @@
   },
   {
     "name": "lmdbxx.tcl",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/aaraujo-main/lmdbxx.tcl",
         "method": "git",
         "extension": true,
         "author": "Alan Araujo",
         "license": "MIT",
         "artifacts": "https://github.com/aaraujo-main/lmdbxx.tcl/releases"
-      }],
+      }
+    ],
     "tags": ["lmdb", "database"],
     "description": "lmdbxx.tcl is a compact Tcl interface to LMDB."
   },
   {
     "name": "ini-tcl",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/MuhammadAbdullah80/ini-tcl",
         "method": "git",
         "author": "Muhammad Abdullah",
         "license": "MIT"
-      }],
+      }
+    ],
     "tags": ["ini", "parser"],
     "description": "A strict INI/config reader and writer for Tcl."
   },
   {
     "name": "tclnostr",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/akovalenko/tclnostr",
         "method": "git",
         "extension": true,
         "author": "Anton Kovalenko",
         "license": "Unlicense"
-      }],
+      }
+    ],
     "tags": ["nostr", "library"],
     "description": "nostr library for Tcl."
   },
   {
     "name": "navrail",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/zhou0/navrail",
         "method": "git",
         "author": "zhou0",
         "license": "GPL-3.0",
         "artifacts": "https://github.com/zhou0/navrail/releases"
-      }],
+      }
+    ],
     "tags": ["tk", "material-design"],
     "description": "A Tcl/Tk implementation of a navigation rail widget with Material Design 3 compliance."
   },
   {
     "name": "mimext",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/Siqsuruq/mimext",
         "method": "git",
         "author": "Maksym Zinchenko",
         "license": "MIT",
         "artifacts": "https://github.com/Siqsuruq/mimext/releases"
-      }],
+      }
+    ],
     "tags": ["mime", "extension"],
     "description": "Tcl Package to get file extention from MIME Type"
   },
   {
     "name": "exprplusplus",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/ksaalfeld/exprplusplus",
         "method": "git",
         "author": "ksaalfeld",
         "license": "Unlicense"
-      }],
+      }
+    ],
     "tags": ["expr", "vector", "math"],
     "description": "Adding list/vector support to the Tcl expr command."
   },
   {
     "name": "tclxlsreader",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/ooa64/tclxlsreader",
         "method": "git",
         "extension": true,
         "author": "Oleh Oliinyk",
         "license": "MPL-2.0"
-      }],
+      }
+    ],
     "tags": ["xls", "excel", "libxls"],
     "description": "Tcl binding to libxls."
   },
   {
     "name": "etclface",
-    "sources": [{
+    "sources": [
+      {
         "url": "https://github.com/fredyouhanaie/etclface",
         "method": "git",
         "extension": true,
         "author": "Fred Youhanaie",
         "license": "Unlicense"
-      }],
+      }
+    ],
     "tags": ["erlang", "interface"],
     "description": "An Erlang/Tcl Interface"
+  },
+  {
+    "name": "tcl_oauth2_library",
+    "sources": [
+      {
+        "url": "https://github.com/johnbuckman/tcl_oauth2_library",
+        "method": "git",
+        "web": "https://johnbuckman.github.io/tcltk/tcl-oauth2.html",
+        "author": "John Buckman",
+        "license": "Tcl/Tk License"
+      }
+    ],
+    "tags": ["oauth", "authorization", "client"],
+    "description": "Pure-Tcl OAuth 2.0 (Authorization Code) client library, with Basecamp and QuickBooks Online examples."
+  },
+  {
+    "name": "openai-sdk-tcl",
+    "sources": [
+      {
+        "url": "https://github.com/jerily/openai-sdk-tcl",
+        "method": "git",
+        "extension": true,
+        "author": "Neofytos Dimitriou",
+        "license": "MIT",
+        "artifacts": "https://github.com/jerily/openai-sdk-tcl/releases"
+      }
+    ],
+    "tags": ["chat", "openai", "client"],
+    "description": "Tcl client for OpenAI Responses and Chat Completions API."
+  },
+  {
+    "name": "prometheus-tcl",
+    "sources": [
+      {
+        "url": "https://github.com/flightaware/prometheus-tcl",
+        "method": "git",
+        "author": "flightaware",
+        "license": "BSD-3-Clause",
+        "artifacts": "https://github.com/flightaware/prometheus-tcl/releases"
+      }
+    ],
+    "tags": ["prometheus", "client"],
+    "description": "Pure Tcl Prometheus Client Library."
+  },
+  {
+    "name": "tclBlend",
+    "sources": [
+      {
+        "url": "https://github.com/ray2501/tclBlend",
+        "method": "git",
+        "extension": true,
+        "author": "Danilo Chang",
+        "license": "Jacl License (UC and Sun terms)",
+        "artifacts": "https://github.com/ray2501/tclBlend/releases"
+      }
+    ],
+      "tags": ["java", "reflection"],
+    "description": "Tcl extension for creating commands in Java and manipulating Java objects from Tcl scripts."
+  },
+  {
+    "name": "tockler",
+    "sources": [
+      {
+        "url": "https://github.com/efrecon/tockler",
+        "method": "git",
+        "author": "Emmanuel Frecon",
+        "license": "ISC"
+      }
+    ],
+    "tags": ["api", "docker"],
+    "description": "Implementation of the docker client API in Tcl."
+  },
+  {
+    "name": "tclunqlite",
+    "sources": [
+      {
+        "url": "https://github.com/ray2501/tclunqlite",
+        "method": "git",
+        "extension": true,
+        "author": "Danilo Chang",
+        "license": "BSD-2-Clause",
+        "artifacts": "https://github.com/ray2501/tclunqlite/releases"
+      }
+    ],
+    "tags": ["unqlite", "database"],
+    "description": "The Tcl interface to the UnQLite library."
+  },
+  {
+    "name": "xjson.tcl",
+    "sources": [
+      {
+        "url": "https://github.com/ianka/xjson.tcl",
+        "method": "git",
+        "author": "Jan Kandziora",
+        "license": "BSD-2-Clause",
+        "artifacts": "https://github.com/ianka/xjson.tcl/releases/tag/v1.12"
+      }
+    ],
+    "tags": ["json", "schema", "validation"],
+    "description": "A Tcl library that validates, collects, composes JSON data against supplied schemas and to/from Tcl data."
   }
 ]
