@@ -8833,5 +8833,47 @@
     ],
     "tags": ["json", "schema", "validation"],
     "description": "A Tcl library that validates, collects, composes JSON data against supplied schemas and to/from Tcl data."
+  },
+  {
+    "name": "lriphoto",
+    "sources": [
+      {
+        "url": "https://github.com/lucmoulinier/LRIPhoto",
+        "method": "git",
+        "extension": true,
+        "author": ["Luc Moulinier", "Xavier Garreau"],
+        "license": "GPL-3.0"
+      }
+    ],
+    "tags": ["image", "photo", "tk"],
+    "description": "Tk extension that transforms photo images in place: scale, rotate, gray levels, black and white."
+  },
+  {
+    "name": "mustache.tcl",
+    "sources": [
+      {
+        "url": "https://github.com/ianka/mustache.tcl",
+        "method": "git",
+        "author": "Jan Kandziora",
+        "license": "BSD-2-Clause"
+      }
+    ],
+    "tags": ["template", "mustache"],
+    "description": "A Tcl implementation of the mustache templating language."
+  },
+  {
+    "name": "csp",
+    "sources": [
+      {
+        "url": "https://github.com/securitykiss-com/csp",
+        "method": "git",
+        "author": "SecurityKISS Ltd",
+        "license": "MIT",
+        "web": "https://securitykiss-com.github.io/csp/csp.html",
+        "artifacts": "https://github.com/securitykiss-com/csp/releases"
+      }
+    ],
+    "tags": ["concurrency", "communicating"],
+    "description": "Tcl library for Golang style concurrency based on Communicating Sequential Processes."
   }
 ]
