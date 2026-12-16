@@ -3597,8 +3597,21 @@
         "artifacts": "https://core.tcl-lang.org/tcltls/wiki/Download"
       }
     ],
-    "tags": ["tls", "security"],
+    "tags": ["tls", "security", "protocols", "network"],
     "description": "TLS support for Tcl applications"
+  },
+  {
+    "name": "tlschan",
+    "sources": [
+      {
+        "url": "https://github.com/pounceandmiss/tlschan",
+        "method": "git",
+        "author": "pounceandmiss",
+        "license": "BSD and others"
+      }
+    ],
+    "tags": ["tls", "security", "protocols", "network"],
+    "description": "TLS extension with openssl, mbedssl, rustls, wolfssl backends"
   },
   {
     "name": "tclspotify",
