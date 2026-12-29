@@ -8888,5 +8888,34 @@
     ],
     "tags": ["concurrency", "communicating"],
     "description": "Tcl library for Golang style concurrency based on Communicating Sequential Processes."
+  },
+  {
+    "name": "oratcl-sourceforge",
+    "sources": [
+      {
+        "url": "https://github.com/toddhelfter/oratcl-sourceforge",
+        "method": "git",
+        "extension": true,
+        "author": "Todd Helfter",
+        "license": "Tcl/Tk License",
+        "artifacts": "https://github.com/toddhelfter/oratcl-sourceforge/releases"
+      }
+    ],
+    "tags": ["database", "oracle"],
+    "description": "Tcl extension providing access to Oracle Database via OCI (Oracle Call Interface)."
+  },
+  {
+    "name": "dotlottie.tcl",
+    "sources": [
+      {
+        "url": "https://github.com/nico-robert/dotlottie.tcl",
+        "method": "git",
+        "author": "Nicolas Robert",
+        "license": "MIT",
+        "artifacts": "https://github.com/nico-robert/dotlottie.tcl/releases"
+      }
+    ],
+    "tags": ["tk", "animation", "lottie", "dotlottie", "ffi"],
+    "description": "A binding for the C API of dotlottie-rs, to play Lottie and dotLottie animations from Tcl/Tk."
   }
 ]
